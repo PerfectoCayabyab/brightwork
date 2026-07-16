@@ -1,0 +1,30 @@
+/* Small enhancements layered on top of theme.json. */
+
+.wp-block-button__link {
+	transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.wp-block-button__link:hover {
+	transform: translateY(-1px);
+}
+
+.wp-block-navigation a {
+	transition: opacity 0.18s ease;
+}
+
+.wp-block-navigation a:hover {
+	opacity: 0.65;
+}
+
+/* Editorial underline offset for readable links in body copy. */
+.entry-content a,
+.wp-block-post-content a {
+	text-underline-offset: 0.15em;
+}
+
+/* Subtle divider used by patterns via the .brightwork-rule class. */
+.brightwork-rule {
+	height: 1px;
+	background: rgba(27, 26, 24, 0.12);
+	border: 0;
+}
